@@ -79,8 +79,25 @@ export async function uploadFile(file: File): Promise<FileMetadata> {
   return uploaded;
 }
 
-export function getDownloadUrl(fileId: number): string {
-  return `/api/files/${fileId}`;
+export async function downloadFile(fileId: number, filename: string): Promise<void> {
+  const token = localStorage.getItem(TOKEN_KEY);
+  if (!token) throw new Error('Not authenticated');
+
+  const res = await fetch(`/api/files/${fileId}`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+
+  if (!res.ok) throw new Error('Download failed');
+
+  const blob = await res.blob();
+  const objectUrl = URL.createObjectURL(blob);
+
+  const anchor = document.createElement('a');
+  anchor.href = objectUrl;
+  anchor.download = filename;
+  anchor.click();
+
+  URL.revokeObjectURL(objectUrl);
 }
 
 export function getToken(): string | null {
