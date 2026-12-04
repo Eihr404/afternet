@@ -1,21 +1,21 @@
 {
-  "name": "afternet",
-  "version": "0.0.1",
-  "private": true,
-  "workspaces": [
-    "packages/core",
-    "packages/aftermail/server",
-    "packages/aftermail/client",
-    "packages/afterdrive/server",
-    "packages/afterdrive/client"
-  ],
-  "scripts": {
-    "dev": "concurrently -n mail,drive -c cyan,green \"npm run dev -w packages/aftermail/server\" \"npm run dev -w packages/afterdrive/server\"",
-    "build": "npm run build -w packages/core && npm run build -w packages/aftermail/server && npm run build -w packages/aftermail/client && npm run build -w packages/afterdrive/server && npm run build -w packages/afterdrive/client",
-    "start": "concurrently -n mail,drive -c cyan,green \"npm start -w packages/aftermail/server\" \"npm start -w packages/afterdrive/server\"",
-    "test": "npm test -w packages/core"
-  },
-  "devDependencies": {
-    "concurrently": "8.2.2"
-  }
+    "name": "afternet",
+    "version": "0.0.1",
+    "private": true,
+    "workspaces": [
+        "packages/core",
+        "packages/aftermail/server",
+        "packages/aftermail/client",
+        "packages/afterdrive/server",
+        "packages/afterdrive/client"
+    ],
+    "scripts": {
+        "dev": "concurrently -n mail,drive -c cyan,green \"npm run dev -w packages/aftermail/server\" \"npm run dev -w packages/afterdrive/server\"",
+        "build": "npm run build -w packages/core && npm run build -w packages/aftermail/server && npm run build -w packages/aftermail/client && npm run build -w packages/afterdrive/server && npm run build -w packages/afterdrive/client",
+        "start": "concurrently -n mail,drive -c cyan,green \"npm start -w packages/aftermail/server\" \"npm start -w packages/afterdrive/server\"",
+        "test": "npm test -w packages/core && npm test -w packages/aftermail/server && npm test -w packages/afterdrive/server"
+    },
+    "devDependencies": {
+        "concurrently": "8.2.2"
+    }
 }

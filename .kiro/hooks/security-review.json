@@ -1,9 +1,15 @@
 {
-  "name": "AfterNet Security Review",
-  "description": "Fires after tasks involving authentication, file handling, or database operations. Reviews changes for exposed secrets, missing auth guards, and token exposure risks.",
-  "trigger": {
-    "type": "task_completion"
-  },
-  "prompt": "A spec task involving authentication, file handling, or database operations has just been completed. Perform this security review:\n\n1. Check that no JWT secrets, passwords, or API keys appear hardcoded in any modified source file. Secrets must come from environment variables only.\n2. If file routes were modified in `packages/afterdrive/server/src/routes/files.ts`: verify all three endpoints use `requireAuth` middleware from `@afternet/core`.\n3. If file download logic was modified: confirm tokens are passed via `Authorization: Bearer` header, never in URLs or query params.\n4. If multer or storage was modified: verify files are stored under `crypto.randomUUID()` names, not original filenames.\n5. If auth routes were modified: confirm passwords are hashed with `hashPassword` from `@afternet/core` and never stored or logged in plaintext.\n6. Report findings. Note residual risks but do not block completion for risks explicitly accepted in the architecture (LAN-only, trusted network).",
-  "enabled": true
+    "version":  "v1",
+    "hooks":  [
+                  {
+                      "enabled":  true,
+                      "description":  "Fires after tasks involving authentication, file handling, or database operations. Reviews changes for exposed secrets, missing auth guards, and token exposure risks.",
+                      "name":  "AfterNet Security Review",
+                      "action":  {
+                                     "prompt":  "A spec task involving authentication, file handling, or database operations has just been completed. Perform this security review:\n\n1. Check that no JWT secrets, passwords, or API keys appear hardcoded in any modified source file. Secrets must come from environment variables only.\n2. If file routes were modified in `packages/afterdrive/server/src/routes/files.ts`: verify all three endpoints use `requireAuth` middleware from `@afternet/core`.\n3. If file download logic was modified: confirm tokens are passed via `Authorization: Bearer` header, never in URLs or query params.\n4. If multer or storage was modified: verify files are stored under `crypto.randomUUID()` names, not original filenames.\n5. If auth routes were modified: confirm passwords are hashed with `hashPassword` from `@afternet/core` and never stored or logged in plaintext.\n6. Report findings. Note residual risks but do not block completion for risks explicitly accepted in the architecture (LAN-only, trusted network).",
+                                     "type":  "agent"
+                                 },
+                      "trigger":  "PostTaskExecution"
+                  }
+              ]
 }
