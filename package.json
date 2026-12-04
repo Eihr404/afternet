@@ -1,0 +1,17 @@
+{
+  "name": "afternet",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": [
+    "packages/core",
+    "packages/aftermail/server",
+    "packages/aftermail/client",
+    "packages/afterdrive/server",
+    "packages/afterdrive/client"
+  ],
+  "scripts": {
+    "dev": "echo \"Run npm run dev in individual workspaces\"",
+    "build": "echo \"Run npm run build in individual workspaces\"",
+    "start": "echo \"Run npm start in individual workspaces\""
+  }
+}

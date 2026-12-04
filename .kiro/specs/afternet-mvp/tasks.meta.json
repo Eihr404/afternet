@@ -1,0 +1,582 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold monorepo foundation": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351476466
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351482201
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351563417
+      }
+    ],
+    "2.1 Set up core package scaffolding": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351476621
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351565404
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351735052
+      }
+    ],
+    "2.2 Implement `config.ts`": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351476683
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351737636
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351830085
+      }
+    ],
+    "2.3 Implement `auth/hash.ts`": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351476837
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351739872
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351833045
+      }
+    ],
+    "2.4 Implement `auth/jwt.ts`": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351476886
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351741972
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351834955
+      }
+    ],
+    "2.5 Implement `middleware.ts` and `index.ts` barrel": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351476931
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351837175
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351903074
+      }
+    ],
+    "3. Checkpoint — core library complete": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351476974
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351905716
+      },
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796352340827
+      }
+    ],
+    "4.1 Set up AfterMail server package scaffolding": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477017
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796352508516
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796352700716
+      }
+    ],
+    "4.2 Implement database module for AfterMail": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477062
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796352704318
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796352758163
+      }
+    ],
+    "4.3 Implement auth routes for AfterMail": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477117
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796352760946
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353198587
+      }
+    ],
+    "4.4 Implement protected REST routes for AfterMail": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477177
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796352763341
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353200728
+      }
+    ],
+    "4.5 Implement Socket.IO server for AfterMail": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477246
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796352765695
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353203917
+      }
+    ],
+    "4.6 Implement AfterMail server entry point": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477314
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353206868
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353247617
+      }
+    ],
+    "5. Checkpoint — AfterMail server complete": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477448
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353250475
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353313398
+      }
+    ],
+    "6.1 Set up AfterMail client package scaffolding": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477521
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353316173
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353420251
+      }
+    ],
+    "6.2 Implement API and Socket.IO service layer for AfterMail client": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477667
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353422656
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353816686
+      }
+    ],
+    "6.3 Implement Login page for AfterMail client": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477719
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353424811
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353819368
+      }
+    ],
+    "6.4 Implement Chat page and components for AfterMail client": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477787
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353821732
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353907115
+      }
+    ],
+    "6.5 Implement App.tsx auth guard and real-time event handling for AfterMail client": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477862
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353909752
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353951833
+      }
+    ],
+    "7. Checkpoint — AfterMail end-to-end wired": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477929
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353956195
+      },
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796354560875
+      }
+    ],
+    "8.1 Set up AfterDrive server package scaffolding": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351477994
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355325298
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355382966
+      }
+    ],
+    "8.2 Implement database module for AfterDrive": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478059
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355387096
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355465532
+      }
+    ],
+    "8.3 Implement multer storage middleware for AfterDrive": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478130
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355391887
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355469532
+      }
+    ],
+    "8.4 Implement auth routes for AfterDrive": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478202
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355395562
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355471902
+      }
+    ],
+    "8.5 Implement file routes for AfterDrive": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478275
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355776743
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355811801
+      }
+    ],
+    "8.7 Implement AfterDrive server entry point": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478343
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355814597
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355843126
+      }
+    ],
+    "9. Checkpoint — AfterDrive server complete": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478411
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355847066
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355871825
+      }
+    ],
+    "10.1 Set up AfterDrive client package scaffolding": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478480
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355875205
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355952301
+      }
+    ],
+    "10.2 Implement API service layer for AfterDrive client": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478553
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355956497
+      }
+    ],
+    "10.3 Implement Login page for AfterDrive client": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478630
+      },
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355959291
+      }
+    ],
+    "10.4 Implement Drive page and components for AfterDrive client": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478702
+      }
+    ],
+    "10.5 Implement App.tsx auth guard for AfterDrive client": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478778
+      }
+    ],
+    "11. Checkpoint — AfterDrive end-to-end wired": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478845
+      }
+    ],
+    "12. Wire root-level integration scripts": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478920
+      }
+    ],
+    "13.1 Run all core tests and confirm they pass": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351478993
+      }
+    ],
+    "13.3 Write root `README.md`": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351479061
+      }
+    ],
+    "14. Final checkpoint — project complete": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351479136
+      }
+    ],
+    "2. Implement `@afternet/core`": [
+      {
+        "executionId": "b3921a8e-c705-4c85-8664-686baf616f89",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796351903121
+      }
+    ],
+    "4. Implement AfterMail server": [
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353247682
+      }
+    ],
+    "6. Implement AfterMail client": [
+      {
+        "executionId": "3f7a480d-2b06-483a-aa7a-9a3efb001356",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796353951892
+      }
+    ],
+    "8. Implement AfterDrive server": [
+      {
+        "executionId": "f807f8a5-8e1e-41f1-bdcf-860533780dd3",
+        "chatSessionId": "sess_c8b3369f-bc7a-482d-8b02-aafad85335a1",
+        "timestamp": 1796355843324
+      }
+    ]
+  }
+}
