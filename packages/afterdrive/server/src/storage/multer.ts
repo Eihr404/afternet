@@ -1,5 +1,4 @@
 import multer from 'multer';
-import { v4 as uuidv4 } from 'uuid';
 import path from 'path';
 import { existsSync, mkdirSync } from 'fs';
 
@@ -18,7 +17,7 @@ const storage = multer.diskStorage({
   filename: (_req, _file, cb) => {
     // Use UUID v4 as the disk filename — no extension, no original name
     // This prevents path traversal attacks and name collisions
-    cb(null, uuidv4());
+    cb(null, crypto.randomUUID());
   },
 });
 

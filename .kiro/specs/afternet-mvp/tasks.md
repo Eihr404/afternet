@@ -207,7 +207,7 @@ Build the AfterNet monorepo in eight dependency-ordered phases: monorepo foundat
   - Confirm `packages/afterdrive/server/src/server.ts` serves that `dist` directory
   - Ensure all tests pass, ask the user if questions arise.
 
-- [~] 12. Wire root-level integration scripts
+- [x] 12. Wire root-level integration scripts
   - Update root `package.json` `scripts` to:
     - `"dev": "concurrently \"npm run dev -w packages/aftermail/server\" \"npm run dev -w packages/afterdrive/server\""` (clients are served by their respective servers)
     - `"build": "npm run build -w packages/core && npm run build -w packages/aftermail/server && npm run build -w packages/aftermail/client && npm run build -w packages/afterdrive/server && npm run build -w packages/afterdrive/client"`
@@ -217,8 +217,8 @@ Build the AfterNet monorepo in eight dependency-ordered phases: monorepo foundat
   - Confirm Vite `vite.config.ts` in both clients uses relative URLs with proxy config for dev mode only
   - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 4.8, 6.8_
 
-- [ ] 13. Final verification and documentation
-  - [~] 13.1 Run all core tests and confirm they pass
+- [x] 13. Final verification and documentation
+  - [x] 13.1 Run all core tests and confirm they pass
     - Execute `npm test -w packages/core`; all property and unit tests must pass
     - _Requirements: 2.8_
 
@@ -226,14 +226,14 @@ Build the AfterNet monorepo in eight dependency-ordered phases: monorepo foundat
     - Grep compiled client bundles in `packages/aftermail/client/dist` and `packages/afterdrive/client/dist` for external URL patterns (`http`, `cdn`, `googleapis`, `gstatic`, `cloudflare`); confirm zero matches
     - _Requirements: 7.6, 4.9, 6.9_
 
-  - [~] 13.3 Write root `README.md`
+  - [x] 13.3 Write root `README.md`
     - Document prerequisites (Node.js version, npm version)
     - Document setup steps: `npm install`, copy `.env.example` to `.env`, set `JWT_SECRET`
     - Document how to run in dev mode (`npm run dev`) and production mode (`npm run build && npm start`)
     - Document the URLs for AfterMail (port 3001) and AfterDrive (port 3002)
     - _Requirements: 1.2, 1.5, 7.1_
 
-- [~] 14. Final checkpoint — project complete
+- [-] 14. Final checkpoint — project complete
   - Ensure all tests pass, ask the user if questions arise.
 
 ## Notes

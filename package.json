@@ -10,8 +10,12 @@
     "packages/afterdrive/client"
   ],
   "scripts": {
-    "dev": "echo \"Run npm run dev in individual workspaces\"",
-    "build": "echo \"Run npm run build in individual workspaces\"",
-    "start": "echo \"Run npm start in individual workspaces\""
+    "dev": "concurrently -n mail,drive -c cyan,green \"npm run dev -w packages/aftermail/server\" \"npm run dev -w packages/afterdrive/server\"",
+    "build": "npm run build -w packages/core && npm run build -w packages/aftermail/server && npm run build -w packages/aftermail/client && npm run build -w packages/afterdrive/server && npm run build -w packages/afterdrive/client",
+    "start": "concurrently -n mail,drive -c cyan,green \"npm start -w packages/aftermail/server\" \"npm start -w packages/afterdrive/server\"",
+    "test": "npm test -w packages/core"
+  },
+  "devDependencies": {
+    "concurrently": "8.2.2"
   }
 }
