@@ -1,0 +1,15 @@
+{
+    "version":  "v1",
+    "hooks":  [
+                  {
+                      "enabled":  true,
+                      "description":  "Runs after a spec task completes. Verifies that the affected package compiles, that existing tests still pass, and that no obvious regressions were introduced.",
+                      "name":  "AfterNet Quality Check",
+                      "action":  {
+                                     "prompt":  "A spec task has just been completed in the AfterNet monorepo. Perform the following quality checks:\n\n1. Identify which package(s) were modified (core, aftermail/server, aftermail/client, afterdrive/server, or afterdrive/client).\n2. Run `npm run build -w \u003caffected-package\u003e` for each modified package from the workspace root. Report TypeScript errors if the build fails.\n3. If `packages/core` was modified, run `npm test -w packages/core`. All 14 tests must pass.\n4. Verify that no `.env` files, `*.db` files, or files under `data/` or `uploads/` were staged for git commit.\n5. Report a summary: packages checked, build results, test results, and any issues found.",
+                                     "type":  "agent"
+                                 },
+                      "trigger":  "PostTaskExecution"
+                  }
+              ]
+}
