@@ -1,0 +1,74 @@
+Actúa como ingeniero de software senior y continúa el desarrollo de un proyecto existente llamado AfterNet, desarrollado para el hackathon Kiroween 2026, categoría Skeleton Crew.
+
+Este es un proyecto colaborativo. El integrante anterior agotó sus créditos de Kiro durante la implementación y ahora debo continuar desde el estado actual del repositorio.
+
+No comiences desde cero. No generes una nueva especificación. No reemplaces la arquitectura existente.
+
+FUENTES PRINCIPALES DE CONTEXTO
+
+Lee los archivos existentes:
+
+- .kiro/steering/product.md
+- .kiro/steering/tech.md
+- .kiro/steering/structure.md
+- .kiro/specs/afternet-mvp/requirements.md
+- .kiro/specs/afternet-mvp/design.md
+- .kiro/specs/afternet-mvp/tasks.md
+
+Utiliza estos archivos como fuente principal de requisitos y decisiones arquitectónicas.
+
+CONTEXTO DEL PROYECTO
+
+AfterNet es una infraestructura de comunicación y almacenamiento local para mantener la continuidad operativa de una organización sin acceso a Internet.
+
+Está compuesto por tres elementos:
+
+- AfterNet Core: biblioteca reutilizable de configuración, autenticación, persistencia y gestión de usuarios.
+- AfterMail: aplicación independiente de mensajería privada en tiempo real.
+- AfterDrive: aplicación independiente de almacenamiento y distribución de archivos.
+
+El stack tecnológico utiliza npm workspaces, Node.js, Express, React, TypeScript, SQLite y Socket.IO.
+
+ESTADO DE IMPLEMENTACIÓN REPORTADO
+
+- Tareas 1–3: monorepo y Core completados.
+- Core obtuvo inicialmente 14/14 pruebas unitarias exitosas.
+- Core fue extendido posteriormente con createDatabase y UserService.
+- Tareas 4–7: AfterMail implementado y compilado.
+- AfterMail fue probado manualmente por el integrante anterior. El registro de usuarios y la mensajería en tiempo real funcionan.
+- Tarea 8: backend de AfterDrive implementado.
+- Tarea 9: servidor AfterDrive compilado sin errores.
+- Tarea 10.1: configuración del frontend AfterDrive completada.
+- Tarea 10.2: servicios API del frontend implementados.
+- Tarea 10.3: el agente alcanzó a escribir Login.tsx, pero la sesión se interrumpió antes de confirmar su finalización.
+- Las tareas restantes de la fase 10 y las tareas 11–14 están pendientes.
+
+PROBLEMAS IDENTIFICADOS
+
+1. El cliente de AfterDrive contiene una función getDownloadUrl que construye una URL directa de descarga. Sin embargo, el backend exige autenticación JWT mediante encabezado Authorization. Verifica esta inconsistencia y utiliza una descarga autenticada mediante fetch, Blob y object URL, sin colocar tokens en URLs.
+
+2. La última instalación reportó 18 vulnerabilidades en dependencias, incluyendo una crítica. Multer 1.4.5-lts.1 y UUID 9.0.1 generaron advertencias. Analiza npm audit y npm audit --omit=dev. Actualiza de manera controlada las dependencias vulnerables a versiones compatibles y corregidas, documentando cualquier riesgo residual. Considera crypto.randomUUID() si permite eliminar una dependencia innecesaria. No utilices npm audit fix --force indiscriminadamente.
+
+3. Revisa que las funcionalidades compartidas realmente se importen desde @afternet/core.
+
+4. Verifica que no existan secretos, contraseñas, bases de datos ni archivos de prueba incluidos en Git.
+
+INSTRUCCIONES DE CONTINUACIÓN
+
+Primero inspecciona el código existente y contrasta el estado real de los archivos con tasks.md. No asumas que una tarea está completa únicamente porque existe un archivo.
+
+Realiza una revisión breve del punto de interrupción. Después continúa automáticamente con las tareas pendientes de la fase 10 y la tarea 11.
+
+Completa la interfaz de AfterDrive respetando la identidad visual existente de AfterMail.
+
+Ejecuta las compilaciones necesarias y verifica el arranque independiente de AfterDrive en el puerto 3002.
+
+Actualiza tasks.md únicamente con actividades realmente completadas.
+
+Evita rehacer componentes funcionales, generar documentación redundante o incorporar funcionalidades fuera de alcance. Tenemos tiempo y créditos limitados.
+
+Detente al finalizar la tarea 11.
+
+Presenta un informe breve en español con los resultados, errores corregidos, pruebas ejecutadas, vulnerabilidades pendientes y comandos necesarios para verificar AfterDrive.
+
+Mantén el código y la documentación técnica en inglés y nuestra comunicación en español.

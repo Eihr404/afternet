@@ -174,7 +174,7 @@ Build the AfterNet monorepo in eight dependency-ordered phases: monorepo foundat
   - Run `npm run build -w packages/afterdrive/server` without TypeScript errors
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 10. Implement AfterDrive client
+- [x] 10. Implement AfterDrive client
   - [x] 10.1 Set up AfterDrive client package scaffolding
     - Add `package.json` with deps `react`, `react-dom`; dev deps `vite`, `@vitejs/plugin-react`, `typescript`, `@types/react`, `@types/react-dom`
     - Add `tsconfig.json` with JSX support
@@ -182,27 +182,27 @@ Build the AfterNet monorepo in eight dependency-ordered phases: monorepo foundat
     - Add `index.html` referencing `src/main.tsx`
     - _Requirements: 6.8, 6.9_
 
-  - [-] 10.2 Implement API service layer for AfterDrive client
+  - [x] 10.2 Implement API service layer for AfterDrive client
     - Create `src/services/api.ts` with a fetch wrapper using relative URLs and injecting `Authorization: Bearer <token>` from `localStorage`
     - _Requirements: 6.8_
 
-  - [ ] 10.3 Implement Login page for AfterDrive client
+  - [x] 10.3 Implement Login page for AfterDrive client
     - Create `src/pages/Login.tsx` with register and login tabs
     - On successful login, store JWT in `localStorage` under key `afterdrive_token` and navigate to `<Drive />`
     - _Requirements: 6.1, 6.2_
 
-  - [~] 10.4 Implement Drive page and components for AfterDrive client
+  - [x] 10.4 Implement Drive page and components for AfterDrive client
     - Create `src/components/FileList.tsx` displaying a table of all shared files with columns for original filename, uploader, size, and timestamp; each row has a download button that calls `GET /api/files/:id` and triggers a browser download via a temporary `<a>` element
     - Create `src/components/UploadPanel.tsx` with a file input and submit button that posts `multipart/form-data` to `POST /api/files`; shows success or error message after submission; on success, signals the parent to refresh the file list
     - Create `src/pages/Drive.tsx` composing `FileList` and `UploadPanel`
     - _Requirements: 6.4, 6.5, 6.6, 6.7_
 
-  - [~] 10.5 Implement App.tsx auth guard for AfterDrive client
+  - [x] 10.5 Implement App.tsx auth guard for AfterDrive client
     - Create `src/App.tsx` that reads `afterdrive_token` from `localStorage`, decodes it client-side, checks `exp`, and renders `<Login />` or `<Drive />` accordingly
     - Apply dark-themed responsive CSS with no external CDN references
     - _Requirements: 6.3, 6.9, 6.10_
 
-- [~] 11. Checkpoint — AfterDrive end-to-end wired
+- [x] 11. Checkpoint — AfterDrive end-to-end wired
   - Run `npm run build -w packages/afterdrive/client`; confirm output lands in `packages/afterdrive/client/dist`
   - Confirm `packages/afterdrive/server/src/server.ts` serves that `dist` directory
   - Ensure all tests pass, ask the user if questions arise.
